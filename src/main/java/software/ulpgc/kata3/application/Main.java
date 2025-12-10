@@ -1,6 +1,7 @@
-package software.ulpgc.kata3;
+package software.ulpgc.kata3.application;
 
-import software.ulpgc.kata3.io.RemoteMovieLoader;
+import software.ulpgc.kata3.viewmodel.Histogram;
+import software.ulpgc.kata3.tasks.HistogramBuilder;
 import software.ulpgc.kata3.model.Movie;
 
 import java.util.List;
